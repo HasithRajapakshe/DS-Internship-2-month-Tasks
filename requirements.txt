@@ -1,0 +1,15 @@
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+joblib==1.4.0
+matplotlib==3.5
+statsmodels==0.14.2
+xgboost==1.7.6
+seaborn==0.13.0
+shap==0.42.1
+imbalanced-learn==0.12.3
+category_encoders==2.6.4
+tensorflow==2.10.0
+keras==2.10.0
+torch
+tensorboard
